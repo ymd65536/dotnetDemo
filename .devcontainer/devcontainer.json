@@ -6,6 +6,11 @@
         "memory": "8gb",
         "storage": "16gb"
     },
+    "features": {
+        "ghcr.io/devcontainers/features/dotnet:2": {
+            "version": "10.0.405"
+        }
+    },
     "postCreateCommand": "grep -qxF 'export PS1=\"$ \"' ~/.bashrc || echo 'export PS1=\"$ \"' >> ~/.bashrc",
     "customizations": {
         "vscode": {
